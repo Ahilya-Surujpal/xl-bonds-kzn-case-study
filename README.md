@@ -10,7 +10,7 @@ Applying for a home loan in South Africa involves complex paperwork, confusing a
 Through direct stakeholder consultations with the brokerage director and analysis of local homebuyer pain points (first-time buyers, refinancers, and property investors in KZN), we identified three core needs:
 1. **Frictionless Client Onboarding:** Allow prospective buyers to estimate bond affordability in ZAR and securely upload sensitive financial documents without mandatory account creation (using browser-token session tracking).
 2. **POPIA-Compliant Security:** Protect sensitive personal and financial documents (Offers to Purchase, Deeds of Sale, Bank Statements, Title Deeds) via file validation, malware scanning, encryption, and strict audit logging.
-3. **On-the-Go Admin Management:** Equip bond consultants with both a web dashboard and a companion mobile app to review submissions, manage website content, and respond to leads remotely.
+3. **Streamlined Client-First Scope:** Pivoted away from building a separate admin mobile app after stakeholder feedback revealed that a responsive, browser-based web platform with direct email routing best matched the brokerage's workflow and maintenance budget.
 
 ---
 
@@ -18,7 +18,7 @@ Through direct stakeholder consultations with the brokerage director and analysi
 Working within a 6-member Agile team, I focused on **user research, problem-solving, systems analysis, business feasibility, and UI/UX design**:
 * **Client Liaison & Requirements Discovery:** Authored the formal Client Agreement and translated weekly stakeholder consultations into actionable functional and non-functional requirements.
 * **User Flow & UX Wireframing:** Mapped the end-to-end client journey and designed low-fidelity desktop wireframes to establish clear visual hierarchy, guided bond calculations, and POPIA-compliant document uploads.
-* **High-Fidelity UI/UX Prototyping:** Co-designed interactive web and mobile prototypes in **Figma** and **Canva**, integrating the client's brand palette (`#2EA80F` Kelly Green, `#1F7A0A` Forest Green) with mobile responsiveness.
+* **High-Fidelity UI/UX Prototyping:** Designed responsive web screens in **Figma** and **Canva**, integrating the client's brand palette (`#2EA80F` Kelly Green, `#1F7A0A` Forest Green) with clear card hierarchies and guided ZAR affordability inputs.
 * **Domain Modelling:** Designed the core **Domain Model Diagram** (Draw.io), mapping relationships across 10 core business entities.
 * **Cloud Cost & Scalability Analysis:** Modelled Microsoft Azure infrastructure running costs and operational feasibility across 100, 1,000, and 10,000+ user growth tiers.
 * **Change Management Strategy:** Developed a stakeholder impact assessment and rollout blueprint using the **ADKAR framework** to ensure smooth adoption by internal bond consultants and external clients.
