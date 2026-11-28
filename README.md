@@ -41,12 +41,15 @@ Working within a 6-member Agile team, I focused on **user research, problem-solv
 
 ---
 
-### 3. High-Fidelity Prototypes (Web & Admin Mobile App)
-*Final visual designs incorporating the XL Bonds KZN brand palette (`#2EA80F` Kelly Green and `#1F7A0A` Forest Green), responsive layouts, and mobile consultant tools for reviewing applicant files on the go.*
+### 3. High-Fidelity Website Prototypes
+*Following iterative client consultations, the project scope was refined from a multi-app suite to a streamlined, responsive **client-facing web platform**—focusing on speed, accessibility, and a frictionless bond application experience.*
 
-![High-Fidelity Prototypes](prototypes.png)
+| **Services & Value Proposition** | **Client Guidance & Resources** |
+| :---: | :---: |
+| ![Why Choose Us](why-choose-us.png) | ![Our Services](our-services.png) |
+| ![Tips and Advice](tips-advice.png) | ![Affordability Calculator](affordability-calculator.png) |
+| ![Secure Document Upload](document-upload.png) | ![Contact Us](contact-us.png) |
 
-* 🔗 **[View Interactive Figma Prototype](#)** *(Replace `#` with your public Figma view-only link)*
 
 ---
 
