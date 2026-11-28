@@ -67,10 +67,31 @@ Working within a 6-member Agile team, I focused on **user research, problem-solv
 
 ---
 
-## 🏗️ Technical & Cloud Architecture
-* **Client Web Portal:** Interactive ZAR affordability calculator, browser-cookie token uploader, partnered bank showcase, client testimonials, and direct enquiry routing.
-* **Admin Web & Mobile Suite:** Two-factor authenticated (2FA) dashboard for reviewing applications, accessing uploaded files on mobile, managing awards/tips/bank partners, and tracking audit logs.
-* **Cloud & Security Stack:** Microsoft Azure (App Service, Azure SQL Database, Azure Blob/File Storage, Azure Key Vault, Azure Queue Service), SSL/TLS encryption, and POPIA compliance controls.
+## 📊 Cloud Cost & Scalability Analysis
+*To ensure the platform remained operationally feasible for a growing KwaZulu-Natal brokerage, I modelled monthly Microsoft Azure running costs (at $1.00 = R16.46 ZAR) across three projected user growth tiers:*
+
+### Baseline Monthly Infrastructure Breakdown (100 Users)
+
+| Service Component | Purpose | Cost Classification | Estimated Monthly Cost (ZAR) |
+| :--- | :--- | :--- | :---: |
+| **Azure App Service (B1 Tier)** | Hosts the live website and application/API code | Baseline Infrastructure | **R213.98** |
+| **Azure SQL Database (S0 Tier)** | Stores applicant details and application statuses | Baseline Infrastructure | **R246.90** |
+| **Azure Blob Storage (Hot Tier)** | Stores encrypted client documents and PDFs | Usage-Dependent | **R49.38** |
+| **Azure Key Vault** | Secures connection strings and encryption keys | Usage-Dependent | **R0.49** *(per 10k ops)* |
+| **Custom `.co.za` Domain** | Maintains the official brokerage web address | Recurring Cost | **R16.46** |
+| **Affordability Calculator** | Built natively in-house (zero third-party API fees) | No External API Cost | **R0.00** |
+| **Baseline Total** | **Initial production configuration** | — | **R527.21 / month** |
+
+### Projected Scaling Budget (100 → 10,000 Users)
+
+| Growth Stage | Active Users | Projected Monthly Budget | Key Scaling Focus |
+| :--- | :---: | :---: | :--- |
+| **Initial Launch** | 100 Users | **R527.21 / month** | Managed hosting, SSL/TLS, error monitoring, and domain renewal |
+| **Medium Growth** | 1,000 Users | **R1,500.00 / month** | Expanded database query capacity, storage volume, and traffic handling |
+| **High Growth** | 10,000 Users | **R5,000.00 / month** | Horizontal scaling, high concurrency, and advanced security monitoring |
+
+![Projected Platform Cost by User Growth](cost-growth.png)
+
 
 ---
 
