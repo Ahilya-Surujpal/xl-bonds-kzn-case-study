@@ -14,6 +14,31 @@ Through direct stakeholder consultations with the brokerage director and analysi
 
 ---
 
+## 📋 Business Analysis & Requirements Discovery
+
+### 1. Problem-to-Solution Mapping
+*Through weekly discovery sessions with the XL Bonds KZN director and research into South African homebuyer friction points, I mapped core business bottlenecks directly to practical digital solutions:*
+
+| Business / User Pain Point | Root Cause Identified | Proposed BA & UX Solution | Developer Feasibility Check |
+| :--- | :--- | :--- | :--- |
+| **High drop-off before enquiry** | Buyers didn't know what bond amount they qualified for before contacting a consultant. | Built-in **ZAR Affordability Calculator** with auto-populated SA prime interest rates. | Coded natively in-house (R0 external API cost) using standard amortization formulas. |
+| **Account-creation friction** | First-time visitors hesitated to register an account just to upload sensitive documents. | **Frictionless browser-cookie token** linking uploads & enquiries to a session without login. | Lightweight session token stored in SQL + Azure Blob Storage; zero auth overhead for clients. |
+| **POPIA & document security risks** | Sensitive financial PDFs (IDs, payslips, Offers to Purchase) were previously sent via unencrypted email. | Categorized **Secure Upload Portal** with file validation, malware scanning, and explicit POPIA consent. | Uses Azure Blob Storage + Key Vault + audit logging to meet SA legal compliance. |
+| **Maintenance & budget bloat** | Initial concept included a separate admin mobile app, increasing cost and complexity. | **Scope Pivot:** Replaced the mobile app with a responsive web platform + direct consultant email routing. | Reduced baseline Azure hosting to **R527.21/month** while keeping workflows simple for staff. |
+
+---
+
+### 2. Core Functional & Non-Functional Requirements Summary
+*Translated stakeholder interviews into structured specifications for the engineering team:*
+
+* **FR-01 — Instant Bond Qualification:** System must accept Gross Monthly Income (ZAR), Loan Term, and current Interest Rate to calculate estimated bond qualification and monthly repayments.
+* **FR-02 — Categorized Document Submission:** System must validate file types/sizes across 4 legal categories (*Offer to Purchase, Deed of Sale, Title Documents, Supporting Financials*) and scan for malware prior to storage.
+* **FR-03 — Lead Routing & Credibility:** System must route validated enquiries directly to the brokerage email with instant user confirmation, while dynamically displaying partnered SA banks and client testimonials.
+* **NFR-01 — POPIA & Data Privacy:** No long-term storage of unnecessary personal data; explicit consent capture and HTTPS/SSL encryption enforced across all data in transit and at rest.
+* **NFR-02 — Performance & Availability:** 24/7 availability with sub-2-second page load times to capture after-hours homebuyer enquiries.
+
+---
+
 ## 🔍 My Role & Key Contributions
 Working within a 6-member Agile team, I focused on **user research, problem-solving, systems analysis, business feasibility, and UI/UX design**:
 * **Client Liaison & Requirements Discovery:** Authored the formal Client Agreement and translated weekly stakeholder consultations into actionable functional and non-functional requirements.
